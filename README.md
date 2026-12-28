@@ -2,7 +2,7 @@
 
 A repository dedicated exclusively to distributing pre-built custom kernels for **Xiaomi Mi 11 Ultra**, **Mi 11 Pro**, and **Mi 11**.
 
-> ⚠️ **Warning:** Flashing a custom kernel carries risks (bootloops, data loss, or boot failures). Always back up your current `boot` / `init_boot` / `dtbo` partitions and verify compatibility with your ROM and active A/B slot before flashing.
+> ⚠️ **Warning:** Flashing a custom kernel carries risks (bootloops, data loss, or boot failures). Always back up your current `boot` partitions and verify compatibility with your ROM and active A/B slot before flashing.
 
 ## Available Kernels
 
